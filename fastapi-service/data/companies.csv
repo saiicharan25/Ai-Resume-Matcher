@@ -1,0 +1,101 @@
+company_id,name,company_size,state,country,city,description,url
+1,TechCorp,5,CA,USA,San Francisco,"TechCorp is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.techcorp.com
+2,DevSoft,4,WA,USA,Seattle,"DevSoft is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.devsoft.com
+3,CloudySystems,3,NY,USA,New York,"CloudySystems is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.cloudysystems.com
+4,NetWeb Solutions,2,TX,USA,Austin,"NetWeb Solutions is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.netwebsolutions.com
+5,DataFlow AI,3,MA,USA,Boston,"DataFlow AI is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.dataflowai.com
+6,Fintech Hub,4,NY,USA,New York,"Fintech Hub is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.fintechhub.com
+7,BioHealth Tech,3,NC,USA,Raleigh,"BioHealth Tech is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.biohealthtech.com
+8,CyberShield Security,2,VA,USA,Arlington,"CyberShield Security is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.cybershieldsecurity.com
+9,RetailPrime,5,WA,USA,Seattle,"RetailPrime is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.retailprime.com
+10,AutoDrive Autonomous,3,CA,USA,San Jose,"AutoDrive Autonomous is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.autodriveautonomous.com
+11,EduTech Systems,2,IL,USA,Chicago,"EduTech Systems is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.edutechsystems.com
+12,GreenEnergy Inc,3,CO,USA,Denver,"GreenEnergy Inc is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.greenenergyinc.com
+13,Alpha Hedge Fund,2,CT,USA,Greenwich,"Alpha Hedge Fund is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.alphahedgefund.com
+14,MediaSphere,4,CA,USA,Los Angeles,"MediaSphere is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.mediasphere.com
+15,LogisticsPro,4,GA,USA,Atlanta,"LogisticsPro is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.logisticspro.com
+16,Apex Consulting,3,IL,USA,Chicago,"Apex Consulting is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.apexconsulting.com
+17,PixelDesign Agency,1,OR,USA,Portland,"PixelDesign Agency is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.pixeldesignagency.com
+18,Innovate Mobile,2,FL,USA,Miami,"Innovate Mobile is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.innovatemobile.com
+19,DeepMinders,2,CA,USA,Palo Alto,"DeepMinders is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.deepminders.com
+20,SaaSify,2,UT,USA,Salt Lake City,"SaaSify is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.saasify.com
+21,Company_21 Solutions,5,CA,USA,Boston,"Company_21 Solutions is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company21solutions.com
+22,Company_22 Tech,1,CA,USA,Denver,"Company_22 Tech is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company22tech.com
+23,Company_23 Group,3,NY,USA,Boston,"Company_23 Group is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company23group.com
+24,Company_24 Lab,2,GA,USA,Austin,"Company_24 Lab is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company24lab.com
+25,Company_25 Lab,2,TX,USA,Seattle,"Company_25 Lab is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company25lab.com
+26,Company_26 Group,3,CO,USA,San Francisco,"Company_26 Group is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company26group.com
+27,Company_27 AI,2,CA,USA,Chicago,"Company_27 AI is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company27ai.com
+28,Company_28 Solutions,5,CA,USA,Atlanta,"Company_28 Solutions is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company28solutions.com
+29,Company_29 Tech,4,TX,USA,Boston,"Company_29 Tech is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company29tech.com
+30,Company_30 Global,3,IL,USA,Austin,"Company_30 Global is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company30global.com
+31,Company_31 Solutions,5,WA,USA,Charlotte,"Company_31 Solutions is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company31solutions.com
+32,Company_32 Tech,5,CO,USA,Boston,"Company_32 Tech is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company32tech.com
+33,Company_33 Partners,2,TX,USA,Boston,"Company_33 Partners is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company33partners.com
+34,Company_34 Group,5,NC,USA,Atlanta,"Company_34 Group is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company34group.com
+35,Company_35 AI,4,CO,USA,Miami,"Company_35 AI is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company35ai.com
+36,Company_36 Systems,3,IL,USA,New York,"Company_36 Systems is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company36systems.com
+37,Company_37 Solutions,1,WA,USA,San Francisco,"Company_37 Solutions is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company37solutions.com
+38,Company_38 Solutions,5,IL,USA,Denver,"Company_38 Solutions is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company38solutions.com
+39,Company_39 Systems,2,IL,USA,Denver,"Company_39 Systems is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company39systems.com
+40,Company_40 AI,1,NC,USA,Austin,"Company_40 AI is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company40ai.com
+41,Company_41 Global,3,FL,USA,Boston,"Company_41 Global is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company41global.com
+42,Company_42 AI,1,FL,USA,San Francisco,"Company_42 AI is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company42ai.com
+43,Company_43 AI,2,CA,USA,New York,"Company_43 AI is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company43ai.com
+44,Company_44 Partners,3,IL,USA,Chicago,"Company_44 Partners is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company44partners.com
+45,Company_45 Group,1,WA,USA,New York,"Company_45 Group is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company45group.com
+46,Company_46 Partners,2,GA,USA,San Francisco,"Company_46 Partners is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company46partners.com
+47,Company_47 Lab,1,CO,USA,Atlanta,"Company_47 Lab is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company47lab.com
+48,Company_48 Solutions,3,FL,USA,Miami,"Company_48 Solutions is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company48solutions.com
+49,Company_49 Global,2,NY,USA,Miami,"Company_49 Global is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company49global.com
+50,Company_50 Systems,4,MA,USA,Miami,"Company_50 Systems is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company50systems.com
+51,Company_51 Systems,2,CA,USA,Boston,"Company_51 Systems is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company51systems.com
+52,Company_52 Solutions,3,NC,USA,Miami,"Company_52 Solutions is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company52solutions.com
+53,Company_53 Tech,2,IL,USA,Boston,"Company_53 Tech is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company53tech.com
+54,Company_54 Tech,1,WA,USA,Atlanta,"Company_54 Tech is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company54tech.com
+55,Company_55 Group,4,CO,USA,Boston,"Company_55 Group is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company55group.com
+56,Company_56 Partners,1,FL,USA,Charlotte,"Company_56 Partners is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company56partners.com
+57,Company_57 AI,5,FL,USA,Atlanta,"Company_57 AI is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company57ai.com
+58,Company_58 Group,3,CA,USA,Denver,"Company_58 Group is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company58group.com
+59,Company_59 Group,1,WA,USA,Miami,"Company_59 Group is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company59group.com
+60,Company_60 Group,2,MA,USA,Boston,"Company_60 Group is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company60group.com
+61,Company_61 Systems,5,CO,USA,Seattle,"Company_61 Systems is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company61systems.com
+62,Company_62 Tech,5,WA,USA,Miami,"Company_62 Tech is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company62tech.com
+63,Company_63 Tech,3,TX,USA,Miami,"Company_63 Tech is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company63tech.com
+64,Company_64 Partners,3,TX,USA,New York,"Company_64 Partners is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company64partners.com
+65,Company_65 Global,3,FL,USA,Chicago,"Company_65 Global is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company65global.com
+66,Company_66 Tech,3,WA,USA,Atlanta,"Company_66 Tech is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company66tech.com
+67,Company_67 Tech,5,NC,USA,Charlotte,"Company_67 Tech is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company67tech.com
+68,Company_68 Tech,4,MA,USA,Denver,"Company_68 Tech is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company68tech.com
+69,Company_69 AI,1,CO,USA,Atlanta,"Company_69 AI is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company69ai.com
+70,Company_70 Partners,3,NY,USA,Chicago,"Company_70 Partners is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company70partners.com
+71,Company_71 Tech,5,WA,USA,Denver,"Company_71 Tech is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company71tech.com
+72,Company_72 Tech,3,IL,USA,Seattle,"Company_72 Tech is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company72tech.com
+73,Company_73 Lab,5,NY,USA,Seattle,"Company_73 Lab is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company73lab.com
+74,Company_74 Solutions,1,NC,USA,Austin,"Company_74 Solutions is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company74solutions.com
+75,Company_75 Systems,5,IL,USA,Atlanta,"Company_75 Systems is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company75systems.com
+76,Company_76 Lab,2,NC,USA,San Francisco,"Company_76 Lab is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company76lab.com
+77,Company_77 AI,4,NC,USA,San Francisco,"Company_77 AI is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company77ai.com
+78,Company_78 Global,1,MA,USA,New York,"Company_78 Global is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company78global.com
+79,Company_79 Tech,2,CO,USA,Denver,"Company_79 Tech is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company79tech.com
+80,Company_80 Lab,3,MA,USA,San Francisco,"Company_80 Lab is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company80lab.com
+81,Company_81 Global,4,MA,USA,Charlotte,"Company_81 Global is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company81global.com
+82,Company_82 Partners,4,CA,USA,Denver,"Company_82 Partners is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company82partners.com
+83,Company_83 AI,1,MA,USA,San Francisco,"Company_83 AI is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company83ai.com
+84,Company_84 Solutions,5,NY,USA,Miami,"Company_84 Solutions is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company84solutions.com
+85,Company_85 Partners,5,CA,USA,Charlotte,"Company_85 Partners is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company85partners.com
+86,Company_86 Solutions,4,CO,USA,Seattle,"Company_86 Solutions is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company86solutions.com
+87,Company_87 Partners,5,GA,USA,Boston,"Company_87 Partners is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company87partners.com
+88,Company_88 Partners,1,FL,USA,Seattle,"Company_88 Partners is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company88partners.com
+89,Company_89 Solutions,1,GA,USA,Seattle,"Company_89 Solutions is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company89solutions.com
+90,Company_90 Systems,3,MA,USA,Austin,"Company_90 Systems is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company90systems.com
+91,Company_91 Partners,2,WA,USA,Boston,"Company_91 Partners is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company91partners.com
+92,Company_92 Lab,3,CA,USA,Atlanta,"Company_92 Lab is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company92lab.com
+93,Company_93 Systems,4,CO,USA,New York,"Company_93 Systems is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company93systems.com
+94,Company_94 Global,5,WA,USA,Atlanta,"Company_94 Global is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company94global.com
+95,Company_95 Group,3,GA,USA,New York,"Company_95 Group is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company95group.com
+96,Company_96 Solutions,4,CA,USA,San Francisco,"Company_96 Solutions is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company96solutions.com
+97,Company_97 Group,4,FL,USA,Seattle,"Company_97 Group is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company97group.com
+98,Company_98 Lab,2,GA,USA,Miami,"Company_98 Lab is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company98lab.com
+99,Company_99 Tech,1,NC,USA,Austin,"Company_99 Tech is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company99tech.com
+100,Company_100 AI,5,GA,USA,San Francisco,"Company_100 AI is a leading player in its industry, dedicated to innovation and delivering value to our customers.",https://www.company100ai.com

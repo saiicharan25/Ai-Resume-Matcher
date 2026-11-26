@@ -1,0 +1,3456 @@
+job_id,skill_abr
+1001,python
+1001,machine learning
+1001,pandas
+1001,numpy
+1001,pytorch
+1001,scikit-learn
+1001,sql
+1002,agile
+1002,project management
+1002,leadership
+1002,communication
+1002,collaboration
+1002,analytics
+1003,agile
+1003,project management
+1003,leadership
+1003,communication
+1003,collaboration
+1003,analytics
+1004,agile
+1004,project management
+1004,leadership
+1004,communication
+1004,collaboration
+1004,analytics
+1005,javascript
+1005,react
+1005,node.js
+1005,express
+1005,postgresql
+1005,rest api
+1005,git
+1006,javascript
+1006,react
+1006,node.js
+1006,express
+1006,postgresql
+1006,rest api
+1006,git
+1007,javascript
+1007,react
+1007,node.js
+1007,express
+1007,postgresql
+1007,rest api
+1007,git
+1008,python
+1008,deep learning
+1008,pytorch
+1008,tensorflow
+1008,llm
+1008,machine learning
+1008,git
+1009,javascript
+1009,react
+1009,node.js
+1009,express
+1009,postgresql
+1009,rest api
+1009,git
+1010,aws
+1010,docker
+1010,kubernetes
+1010,terraform
+1010,ci/cd
+1010,linux
+1010,shell
+1011,javascript
+1011,typescript
+1011,react
+1011,html
+1011,css
+1011,redux
+1011,git
+1012,javascript
+1012,typescript
+1012,react
+1012,html
+1012,css
+1012,redux
+1012,git
+1013,python
+1013,sql
+1013,big data
+1013,data engineering
+1013,aws
+1013,postgresql
+1013,problem solving
+1014,python
+1014,sql
+1014,big data
+1014,data engineering
+1014,aws
+1014,postgresql
+1014,problem solving
+1015,aws
+1015,docker
+1015,kubernetes
+1015,terraform
+1015,ci/cd
+1015,linux
+1015,shell
+1016,java
+1016,spring boot
+1016,sql
+1016,git
+1016,rest api
+1016,oop
+1016,docker
+1017,python
+1017,sql
+1017,big data
+1017,data engineering
+1017,aws
+1017,postgresql
+1017,problem solving
+1018,python
+1018,sql
+1018,big data
+1018,data engineering
+1018,aws
+1018,postgresql
+1018,problem solving
+1019,python
+1019,sql
+1019,big data
+1019,data engineering
+1019,aws
+1019,postgresql
+1019,problem solving
+1020,javascript
+1020,typescript
+1020,react
+1020,html
+1020,css
+1020,redux
+1020,git
+1021,java
+1021,spring boot
+1021,sql
+1021,git
+1021,rest api
+1021,oop
+1021,docker
+1022,python
+1022,deep learning
+1022,pytorch
+1022,tensorflow
+1022,llm
+1022,machine learning
+1022,git
+1023,javascript
+1023,react
+1023,node.js
+1023,express
+1023,postgresql
+1023,rest api
+1023,git
+1024,javascript
+1024,react
+1024,node.js
+1024,express
+1024,postgresql
+1024,rest api
+1024,git
+1025,aws
+1025,docker
+1025,kubernetes
+1025,terraform
+1025,ci/cd
+1025,linux
+1025,shell
+1026,java
+1026,spring boot
+1026,sql
+1026,git
+1026,rest api
+1026,oop
+1026,docker
+1027,javascript
+1027,react
+1027,node.js
+1027,express
+1027,postgresql
+1027,rest api
+1027,git
+1028,python
+1028,deep learning
+1028,pytorch
+1028,tensorflow
+1028,llm
+1028,machine learning
+1028,git
+1029,agile
+1029,project management
+1029,leadership
+1029,communication
+1029,collaboration
+1029,analytics
+1030,python
+1030,machine learning
+1030,pandas
+1030,numpy
+1030,pytorch
+1030,scikit-learn
+1030,sql
+1031,python
+1031,sql
+1031,big data
+1031,data engineering
+1031,aws
+1031,postgresql
+1031,problem solving
+1032,python
+1032,deep learning
+1032,pytorch
+1032,tensorflow
+1032,llm
+1032,machine learning
+1032,git
+1033,agile
+1033,project management
+1033,leadership
+1033,communication
+1033,collaboration
+1033,analytics
+1034,javascript
+1034,typescript
+1034,react
+1034,html
+1034,css
+1034,redux
+1034,git
+1035,python
+1035,machine learning
+1035,pandas
+1035,numpy
+1035,pytorch
+1035,scikit-learn
+1035,sql
+1036,python
+1036,deep learning
+1036,pytorch
+1036,tensorflow
+1036,llm
+1036,machine learning
+1036,git
+1037,javascript
+1037,typescript
+1037,react
+1037,html
+1037,css
+1037,redux
+1037,git
+1038,agile
+1038,project management
+1038,leadership
+1038,communication
+1038,collaboration
+1038,analytics
+1039,javascript
+1039,react
+1039,node.js
+1039,express
+1039,postgresql
+1039,rest api
+1039,git
+1040,python
+1040,sql
+1040,big data
+1040,data engineering
+1040,aws
+1040,postgresql
+1040,problem solving
+1041,python
+1041,machine learning
+1041,pandas
+1041,numpy
+1041,pytorch
+1041,scikit-learn
+1041,sql
+1042,python
+1042,machine learning
+1042,pandas
+1042,numpy
+1042,pytorch
+1042,scikit-learn
+1042,sql
+1043,aws
+1043,docker
+1043,kubernetes
+1043,terraform
+1043,ci/cd
+1043,linux
+1043,shell
+1044,aws
+1044,docker
+1044,kubernetes
+1044,terraform
+1044,ci/cd
+1044,linux
+1044,shell
+1045,python
+1045,deep learning
+1045,pytorch
+1045,tensorflow
+1045,llm
+1045,machine learning
+1045,git
+1046,aws
+1046,docker
+1046,kubernetes
+1046,terraform
+1046,ci/cd
+1046,linux
+1046,shell
+1047,java
+1047,spring boot
+1047,sql
+1047,git
+1047,rest api
+1047,oop
+1047,docker
+1048,java
+1048,spring boot
+1048,sql
+1048,git
+1048,rest api
+1048,oop
+1048,docker
+1049,java
+1049,spring boot
+1049,sql
+1049,git
+1049,rest api
+1049,oop
+1049,docker
+1050,python
+1050,machine learning
+1050,pandas
+1050,numpy
+1050,pytorch
+1050,scikit-learn
+1050,sql
+1051,javascript
+1051,react
+1051,node.js
+1051,express
+1051,postgresql
+1051,rest api
+1051,git
+1052,python
+1052,machine learning
+1052,pandas
+1052,numpy
+1052,pytorch
+1052,scikit-learn
+1052,sql
+1053,aws
+1053,docker
+1053,kubernetes
+1053,terraform
+1053,ci/cd
+1053,linux
+1053,shell
+1054,javascript
+1054,typescript
+1054,react
+1054,html
+1054,css
+1054,redux
+1054,git
+1055,python
+1055,deep learning
+1055,pytorch
+1055,tensorflow
+1055,llm
+1055,machine learning
+1055,git
+1056,python
+1056,sql
+1056,big data
+1056,data engineering
+1056,aws
+1056,postgresql
+1056,problem solving
+1057,aws
+1057,docker
+1057,kubernetes
+1057,terraform
+1057,ci/cd
+1057,linux
+1057,shell
+1058,aws
+1058,docker
+1058,kubernetes
+1058,terraform
+1058,ci/cd
+1058,linux
+1058,shell
+1059,aws
+1059,docker
+1059,kubernetes
+1059,terraform
+1059,ci/cd
+1059,linux
+1059,shell
+1060,python
+1060,deep learning
+1060,pytorch
+1060,tensorflow
+1060,llm
+1060,machine learning
+1060,git
+1061,python
+1061,machine learning
+1061,pandas
+1061,numpy
+1061,pytorch
+1061,scikit-learn
+1061,sql
+1062,python
+1062,sql
+1062,big data
+1062,data engineering
+1062,aws
+1062,postgresql
+1062,problem solving
+1063,agile
+1063,project management
+1063,leadership
+1063,communication
+1063,collaboration
+1063,analytics
+1064,python
+1064,sql
+1064,big data
+1064,data engineering
+1064,aws
+1064,postgresql
+1064,problem solving
+1065,java
+1065,spring boot
+1065,sql
+1065,git
+1065,rest api
+1065,oop
+1065,docker
+1066,java
+1066,spring boot
+1066,sql
+1066,git
+1066,rest api
+1066,oop
+1066,docker
+1067,python
+1067,sql
+1067,big data
+1067,data engineering
+1067,aws
+1067,postgresql
+1067,problem solving
+1068,python
+1068,deep learning
+1068,pytorch
+1068,tensorflow
+1068,llm
+1068,machine learning
+1068,git
+1069,javascript
+1069,typescript
+1069,react
+1069,html
+1069,css
+1069,redux
+1069,git
+1070,python
+1070,machine learning
+1070,pandas
+1070,numpy
+1070,pytorch
+1070,scikit-learn
+1070,sql
+1071,agile
+1071,project management
+1071,leadership
+1071,communication
+1071,collaboration
+1071,analytics
+1072,javascript
+1072,react
+1072,node.js
+1072,express
+1072,postgresql
+1072,rest api
+1072,git
+1073,python
+1073,machine learning
+1073,pandas
+1073,numpy
+1073,pytorch
+1073,scikit-learn
+1073,sql
+1074,python
+1074,deep learning
+1074,pytorch
+1074,tensorflow
+1074,llm
+1074,machine learning
+1074,git
+1075,javascript
+1075,react
+1075,node.js
+1075,express
+1075,postgresql
+1075,rest api
+1075,git
+1076,python
+1076,deep learning
+1076,pytorch
+1076,tensorflow
+1076,llm
+1076,machine learning
+1076,git
+1077,javascript
+1077,typescript
+1077,react
+1077,html
+1077,css
+1077,redux
+1077,git
+1078,python
+1078,machine learning
+1078,pandas
+1078,numpy
+1078,pytorch
+1078,scikit-learn
+1078,sql
+1079,javascript
+1079,react
+1079,node.js
+1079,express
+1079,postgresql
+1079,rest api
+1079,git
+1080,python
+1080,machine learning
+1080,pandas
+1080,numpy
+1080,pytorch
+1080,scikit-learn
+1080,sql
+1081,javascript
+1081,react
+1081,node.js
+1081,express
+1081,postgresql
+1081,rest api
+1081,git
+1082,java
+1082,spring boot
+1082,sql
+1082,git
+1082,rest api
+1082,oop
+1082,docker
+1083,java
+1083,spring boot
+1083,sql
+1083,git
+1083,rest api
+1083,oop
+1083,docker
+1084,javascript
+1084,react
+1084,node.js
+1084,express
+1084,postgresql
+1084,rest api
+1084,git
+1085,python
+1085,machine learning
+1085,pandas
+1085,numpy
+1085,pytorch
+1085,scikit-learn
+1085,sql
+1086,javascript
+1086,typescript
+1086,react
+1086,html
+1086,css
+1086,redux
+1086,git
+1087,java
+1087,spring boot
+1087,sql
+1087,git
+1087,rest api
+1087,oop
+1087,docker
+1088,python
+1088,deep learning
+1088,pytorch
+1088,tensorflow
+1088,llm
+1088,machine learning
+1088,git
+1089,javascript
+1089,react
+1089,node.js
+1089,express
+1089,postgresql
+1089,rest api
+1089,git
+1090,javascript
+1090,typescript
+1090,react
+1090,html
+1090,css
+1090,redux
+1090,git
+1091,javascript
+1091,react
+1091,node.js
+1091,express
+1091,postgresql
+1091,rest api
+1091,git
+1092,javascript
+1092,typescript
+1092,react
+1092,html
+1092,css
+1092,redux
+1092,git
+1093,python
+1093,deep learning
+1093,pytorch
+1093,tensorflow
+1093,llm
+1093,machine learning
+1093,git
+1094,python
+1094,machine learning
+1094,pandas
+1094,numpy
+1094,pytorch
+1094,scikit-learn
+1094,sql
+1095,javascript
+1095,react
+1095,node.js
+1095,express
+1095,postgresql
+1095,rest api
+1095,git
+1096,java
+1096,spring boot
+1096,sql
+1096,git
+1096,rest api
+1096,oop
+1096,docker
+1097,javascript
+1097,typescript
+1097,react
+1097,html
+1097,css
+1097,redux
+1097,git
+1098,java
+1098,spring boot
+1098,sql
+1098,git
+1098,rest api
+1098,oop
+1098,docker
+1099,agile
+1099,project management
+1099,leadership
+1099,communication
+1099,collaboration
+1099,analytics
+1100,aws
+1100,docker
+1100,kubernetes
+1100,terraform
+1100,ci/cd
+1100,linux
+1100,shell
+1101,aws
+1101,docker
+1101,kubernetes
+1101,terraform
+1101,ci/cd
+1101,linux
+1101,shell
+1102,python
+1102,deep learning
+1102,pytorch
+1102,tensorflow
+1102,llm
+1102,machine learning
+1102,git
+1103,python
+1103,sql
+1103,big data
+1103,data engineering
+1103,aws
+1103,postgresql
+1103,problem solving
+1104,python
+1104,sql
+1104,big data
+1104,data engineering
+1104,aws
+1104,postgresql
+1104,problem solving
+1105,aws
+1105,docker
+1105,kubernetes
+1105,terraform
+1105,ci/cd
+1105,linux
+1105,shell
+1106,agile
+1106,project management
+1106,leadership
+1106,communication
+1106,collaboration
+1106,analytics
+1107,python
+1107,deep learning
+1107,pytorch
+1107,tensorflow
+1107,llm
+1107,machine learning
+1107,git
+1108,javascript
+1108,react
+1108,node.js
+1108,express
+1108,postgresql
+1108,rest api
+1108,git
+1109,python
+1109,deep learning
+1109,pytorch
+1109,tensorflow
+1109,llm
+1109,machine learning
+1109,git
+1110,javascript
+1110,react
+1110,node.js
+1110,express
+1110,postgresql
+1110,rest api
+1110,git
+1111,python
+1111,sql
+1111,big data
+1111,data engineering
+1111,aws
+1111,postgresql
+1111,problem solving
+1112,python
+1112,deep learning
+1112,pytorch
+1112,tensorflow
+1112,llm
+1112,machine learning
+1112,git
+1113,python
+1113,deep learning
+1113,pytorch
+1113,tensorflow
+1113,llm
+1113,machine learning
+1113,git
+1114,agile
+1114,project management
+1114,leadership
+1114,communication
+1114,collaboration
+1114,analytics
+1115,javascript
+1115,typescript
+1115,react
+1115,html
+1115,css
+1115,redux
+1115,git
+1116,java
+1116,spring boot
+1116,sql
+1116,git
+1116,rest api
+1116,oop
+1116,docker
+1117,aws
+1117,docker
+1117,kubernetes
+1117,terraform
+1117,ci/cd
+1117,linux
+1117,shell
+1118,python
+1118,machine learning
+1118,pandas
+1118,numpy
+1118,pytorch
+1118,scikit-learn
+1118,sql
+1119,python
+1119,deep learning
+1119,pytorch
+1119,tensorflow
+1119,llm
+1119,machine learning
+1119,git
+1120,java
+1120,spring boot
+1120,sql
+1120,git
+1120,rest api
+1120,oop
+1120,docker
+1121,javascript
+1121,typescript
+1121,react
+1121,html
+1121,css
+1121,redux
+1121,git
+1122,aws
+1122,docker
+1122,kubernetes
+1122,terraform
+1122,ci/cd
+1122,linux
+1122,shell
+1123,javascript
+1123,react
+1123,node.js
+1123,express
+1123,postgresql
+1123,rest api
+1123,git
+1124,aws
+1124,docker
+1124,kubernetes
+1124,terraform
+1124,ci/cd
+1124,linux
+1124,shell
+1125,aws
+1125,docker
+1125,kubernetes
+1125,terraform
+1125,ci/cd
+1125,linux
+1125,shell
+1126,java
+1126,spring boot
+1126,sql
+1126,git
+1126,rest api
+1126,oop
+1126,docker
+1127,agile
+1127,project management
+1127,leadership
+1127,communication
+1127,collaboration
+1127,analytics
+1128,python
+1128,machine learning
+1128,pandas
+1128,numpy
+1128,pytorch
+1128,scikit-learn
+1128,sql
+1129,agile
+1129,project management
+1129,leadership
+1129,communication
+1129,collaboration
+1129,analytics
+1130,agile
+1130,project management
+1130,leadership
+1130,communication
+1130,collaboration
+1130,analytics
+1131,javascript
+1131,typescript
+1131,react
+1131,html
+1131,css
+1131,redux
+1131,git
+1132,python
+1132,machine learning
+1132,pandas
+1132,numpy
+1132,pytorch
+1132,scikit-learn
+1132,sql
+1133,python
+1133,sql
+1133,big data
+1133,data engineering
+1133,aws
+1133,postgresql
+1133,problem solving
+1134,javascript
+1134,typescript
+1134,react
+1134,html
+1134,css
+1134,redux
+1134,git
+1135,java
+1135,spring boot
+1135,sql
+1135,git
+1135,rest api
+1135,oop
+1135,docker
+1136,aws
+1136,docker
+1136,kubernetes
+1136,terraform
+1136,ci/cd
+1136,linux
+1136,shell
+1137,java
+1137,spring boot
+1137,sql
+1137,git
+1137,rest api
+1137,oop
+1137,docker
+1138,javascript
+1138,react
+1138,node.js
+1138,express
+1138,postgresql
+1138,rest api
+1138,git
+1139,python
+1139,deep learning
+1139,pytorch
+1139,tensorflow
+1139,llm
+1139,machine learning
+1139,git
+1140,python
+1140,sql
+1140,big data
+1140,data engineering
+1140,aws
+1140,postgresql
+1140,problem solving
+1141,aws
+1141,docker
+1141,kubernetes
+1141,terraform
+1141,ci/cd
+1141,linux
+1141,shell
+1142,javascript
+1142,typescript
+1142,react
+1142,html
+1142,css
+1142,redux
+1142,git
+1143,javascript
+1143,typescript
+1143,react
+1143,html
+1143,css
+1143,redux
+1143,git
+1144,python
+1144,sql
+1144,big data
+1144,data engineering
+1144,aws
+1144,postgresql
+1144,problem solving
+1145,agile
+1145,project management
+1145,leadership
+1145,communication
+1145,collaboration
+1145,analytics
+1146,javascript
+1146,react
+1146,node.js
+1146,express
+1146,postgresql
+1146,rest api
+1146,git
+1147,aws
+1147,docker
+1147,kubernetes
+1147,terraform
+1147,ci/cd
+1147,linux
+1147,shell
+1148,agile
+1148,project management
+1148,leadership
+1148,communication
+1148,collaboration
+1148,analytics
+1149,python
+1149,sql
+1149,big data
+1149,data engineering
+1149,aws
+1149,postgresql
+1149,problem solving
+1150,javascript
+1150,typescript
+1150,react
+1150,html
+1150,css
+1150,redux
+1150,git
+1151,javascript
+1151,typescript
+1151,react
+1151,html
+1151,css
+1151,redux
+1151,git
+1152,aws
+1152,docker
+1152,kubernetes
+1152,terraform
+1152,ci/cd
+1152,linux
+1152,shell
+1153,javascript
+1153,typescript
+1153,react
+1153,html
+1153,css
+1153,redux
+1153,git
+1154,javascript
+1154,typescript
+1154,react
+1154,html
+1154,css
+1154,redux
+1154,git
+1155,aws
+1155,docker
+1155,kubernetes
+1155,terraform
+1155,ci/cd
+1155,linux
+1155,shell
+1156,python
+1156,sql
+1156,big data
+1156,data engineering
+1156,aws
+1156,postgresql
+1156,problem solving
+1157,java
+1157,spring boot
+1157,sql
+1157,git
+1157,rest api
+1157,oop
+1157,docker
+1158,javascript
+1158,typescript
+1158,react
+1158,html
+1158,css
+1158,redux
+1158,git
+1159,java
+1159,spring boot
+1159,sql
+1159,git
+1159,rest api
+1159,oop
+1159,docker
+1160,java
+1160,spring boot
+1160,sql
+1160,git
+1160,rest api
+1160,oop
+1160,docker
+1161,javascript
+1161,react
+1161,node.js
+1161,express
+1161,postgresql
+1161,rest api
+1161,git
+1162,javascript
+1162,typescript
+1162,react
+1162,html
+1162,css
+1162,redux
+1162,git
+1163,python
+1163,sql
+1163,big data
+1163,data engineering
+1163,aws
+1163,postgresql
+1163,problem solving
+1164,java
+1164,spring boot
+1164,sql
+1164,git
+1164,rest api
+1164,oop
+1164,docker
+1165,agile
+1165,project management
+1165,leadership
+1165,communication
+1165,collaboration
+1165,analytics
+1166,java
+1166,spring boot
+1166,sql
+1166,git
+1166,rest api
+1166,oop
+1166,docker
+1167,aws
+1167,docker
+1167,kubernetes
+1167,terraform
+1167,ci/cd
+1167,linux
+1167,shell
+1168,python
+1168,sql
+1168,big data
+1168,data engineering
+1168,aws
+1168,postgresql
+1168,problem solving
+1169,javascript
+1169,react
+1169,node.js
+1169,express
+1169,postgresql
+1169,rest api
+1169,git
+1170,python
+1170,deep learning
+1170,pytorch
+1170,tensorflow
+1170,llm
+1170,machine learning
+1170,git
+1171,javascript
+1171,react
+1171,node.js
+1171,express
+1171,postgresql
+1171,rest api
+1171,git
+1172,aws
+1172,docker
+1172,kubernetes
+1172,terraform
+1172,ci/cd
+1172,linux
+1172,shell
+1173,python
+1173,machine learning
+1173,pandas
+1173,numpy
+1173,pytorch
+1173,scikit-learn
+1173,sql
+1174,python
+1174,machine learning
+1174,pandas
+1174,numpy
+1174,pytorch
+1174,scikit-learn
+1174,sql
+1175,javascript
+1175,react
+1175,node.js
+1175,express
+1175,postgresql
+1175,rest api
+1175,git
+1176,python
+1176,deep learning
+1176,pytorch
+1176,tensorflow
+1176,llm
+1176,machine learning
+1176,git
+1177,aws
+1177,docker
+1177,kubernetes
+1177,terraform
+1177,ci/cd
+1177,linux
+1177,shell
+1178,java
+1178,spring boot
+1178,sql
+1178,git
+1178,rest api
+1178,oop
+1178,docker
+1179,javascript
+1179,react
+1179,node.js
+1179,express
+1179,postgresql
+1179,rest api
+1179,git
+1180,agile
+1180,project management
+1180,leadership
+1180,communication
+1180,collaboration
+1180,analytics
+1181,python
+1181,deep learning
+1181,pytorch
+1181,tensorflow
+1181,llm
+1181,machine learning
+1181,git
+1182,java
+1182,spring boot
+1182,sql
+1182,git
+1182,rest api
+1182,oop
+1182,docker
+1183,python
+1183,sql
+1183,big data
+1183,data engineering
+1183,aws
+1183,postgresql
+1183,problem solving
+1184,aws
+1184,docker
+1184,kubernetes
+1184,terraform
+1184,ci/cd
+1184,linux
+1184,shell
+1185,java
+1185,spring boot
+1185,sql
+1185,git
+1185,rest api
+1185,oop
+1185,docker
+1186,java
+1186,spring boot
+1186,sql
+1186,git
+1186,rest api
+1186,oop
+1186,docker
+1187,python
+1187,machine learning
+1187,pandas
+1187,numpy
+1187,pytorch
+1187,scikit-learn
+1187,sql
+1188,aws
+1188,docker
+1188,kubernetes
+1188,terraform
+1188,ci/cd
+1188,linux
+1188,shell
+1189,javascript
+1189,typescript
+1189,react
+1189,html
+1189,css
+1189,redux
+1189,git
+1190,python
+1190,machine learning
+1190,pandas
+1190,numpy
+1190,pytorch
+1190,scikit-learn
+1190,sql
+1191,aws
+1191,docker
+1191,kubernetes
+1191,terraform
+1191,ci/cd
+1191,linux
+1191,shell
+1192,aws
+1192,docker
+1192,kubernetes
+1192,terraform
+1192,ci/cd
+1192,linux
+1192,shell
+1193,java
+1193,spring boot
+1193,sql
+1193,git
+1193,rest api
+1193,oop
+1193,docker
+1194,python
+1194,machine learning
+1194,pandas
+1194,numpy
+1194,pytorch
+1194,scikit-learn
+1194,sql
+1195,python
+1195,machine learning
+1195,pandas
+1195,numpy
+1195,pytorch
+1195,scikit-learn
+1195,sql
+1196,java
+1196,spring boot
+1196,sql
+1196,git
+1196,rest api
+1196,oop
+1196,docker
+1197,java
+1197,spring boot
+1197,sql
+1197,git
+1197,rest api
+1197,oop
+1197,docker
+1198,agile
+1198,project management
+1198,leadership
+1198,communication
+1198,collaboration
+1198,analytics
+1199,java
+1199,spring boot
+1199,sql
+1199,git
+1199,rest api
+1199,oop
+1199,docker
+1200,java
+1200,spring boot
+1200,sql
+1200,git
+1200,rest api
+1200,oop
+1200,docker
+1201,java
+1201,spring boot
+1201,sql
+1201,git
+1201,rest api
+1201,oop
+1201,docker
+1202,javascript
+1202,typescript
+1202,react
+1202,html
+1202,css
+1202,redux
+1202,git
+1203,python
+1203,sql
+1203,big data
+1203,data engineering
+1203,aws
+1203,postgresql
+1203,problem solving
+1204,javascript
+1204,react
+1204,node.js
+1204,express
+1204,postgresql
+1204,rest api
+1204,git
+1205,python
+1205,deep learning
+1205,pytorch
+1205,tensorflow
+1205,llm
+1205,machine learning
+1205,git
+1206,python
+1206,sql
+1206,big data
+1206,data engineering
+1206,aws
+1206,postgresql
+1206,problem solving
+1207,javascript
+1207,typescript
+1207,react
+1207,html
+1207,css
+1207,redux
+1207,git
+1208,agile
+1208,project management
+1208,leadership
+1208,communication
+1208,collaboration
+1208,analytics
+1209,aws
+1209,docker
+1209,kubernetes
+1209,terraform
+1209,ci/cd
+1209,linux
+1209,shell
+1210,agile
+1210,project management
+1210,leadership
+1210,communication
+1210,collaboration
+1210,analytics
+1211,python
+1211,machine learning
+1211,pandas
+1211,numpy
+1211,pytorch
+1211,scikit-learn
+1211,sql
+1212,java
+1212,spring boot
+1212,sql
+1212,git
+1212,rest api
+1212,oop
+1212,docker
+1213,python
+1213,deep learning
+1213,pytorch
+1213,tensorflow
+1213,llm
+1213,machine learning
+1213,git
+1214,python
+1214,machine learning
+1214,pandas
+1214,numpy
+1214,pytorch
+1214,scikit-learn
+1214,sql
+1215,aws
+1215,docker
+1215,kubernetes
+1215,terraform
+1215,ci/cd
+1215,linux
+1215,shell
+1216,javascript
+1216,react
+1216,node.js
+1216,express
+1216,postgresql
+1216,rest api
+1216,git
+1217,aws
+1217,docker
+1217,kubernetes
+1217,terraform
+1217,ci/cd
+1217,linux
+1217,shell
+1218,javascript
+1218,react
+1218,node.js
+1218,express
+1218,postgresql
+1218,rest api
+1218,git
+1219,agile
+1219,project management
+1219,leadership
+1219,communication
+1219,collaboration
+1219,analytics
+1220,python
+1220,deep learning
+1220,pytorch
+1220,tensorflow
+1220,llm
+1220,machine learning
+1220,git
+1221,python
+1221,deep learning
+1221,pytorch
+1221,tensorflow
+1221,llm
+1221,machine learning
+1221,git
+1222,javascript
+1222,typescript
+1222,react
+1222,html
+1222,css
+1222,redux
+1222,git
+1223,python
+1223,deep learning
+1223,pytorch
+1223,tensorflow
+1223,llm
+1223,machine learning
+1223,git
+1224,javascript
+1224,react
+1224,node.js
+1224,express
+1224,postgresql
+1224,rest api
+1224,git
+1225,python
+1225,deep learning
+1225,pytorch
+1225,tensorflow
+1225,llm
+1225,machine learning
+1225,git
+1226,python
+1226,machine learning
+1226,pandas
+1226,numpy
+1226,pytorch
+1226,scikit-learn
+1226,sql
+1227,python
+1227,sql
+1227,big data
+1227,data engineering
+1227,aws
+1227,postgresql
+1227,problem solving
+1228,python
+1228,machine learning
+1228,pandas
+1228,numpy
+1228,pytorch
+1228,scikit-learn
+1228,sql
+1229,agile
+1229,project management
+1229,leadership
+1229,communication
+1229,collaboration
+1229,analytics
+1230,java
+1230,spring boot
+1230,sql
+1230,git
+1230,rest api
+1230,oop
+1230,docker
+1231,aws
+1231,docker
+1231,kubernetes
+1231,terraform
+1231,ci/cd
+1231,linux
+1231,shell
+1232,python
+1232,machine learning
+1232,pandas
+1232,numpy
+1232,pytorch
+1232,scikit-learn
+1232,sql
+1233,python
+1233,machine learning
+1233,pandas
+1233,numpy
+1233,pytorch
+1233,scikit-learn
+1233,sql
+1234,python
+1234,sql
+1234,big data
+1234,data engineering
+1234,aws
+1234,postgresql
+1234,problem solving
+1235,agile
+1235,project management
+1235,leadership
+1235,communication
+1235,collaboration
+1235,analytics
+1236,python
+1236,deep learning
+1236,pytorch
+1236,tensorflow
+1236,llm
+1236,machine learning
+1236,git
+1237,javascript
+1237,typescript
+1237,react
+1237,html
+1237,css
+1237,redux
+1237,git
+1238,python
+1238,deep learning
+1238,pytorch
+1238,tensorflow
+1238,llm
+1238,machine learning
+1238,git
+1239,python
+1239,machine learning
+1239,pandas
+1239,numpy
+1239,pytorch
+1239,scikit-learn
+1239,sql
+1240,javascript
+1240,typescript
+1240,react
+1240,html
+1240,css
+1240,redux
+1240,git
+1241,aws
+1241,docker
+1241,kubernetes
+1241,terraform
+1241,ci/cd
+1241,linux
+1241,shell
+1242,python
+1242,sql
+1242,big data
+1242,data engineering
+1242,aws
+1242,postgresql
+1242,problem solving
+1243,aws
+1243,docker
+1243,kubernetes
+1243,terraform
+1243,ci/cd
+1243,linux
+1243,shell
+1244,python
+1244,sql
+1244,big data
+1244,data engineering
+1244,aws
+1244,postgresql
+1244,problem solving
+1245,javascript
+1245,typescript
+1245,react
+1245,html
+1245,css
+1245,redux
+1245,git
+1246,aws
+1246,docker
+1246,kubernetes
+1246,terraform
+1246,ci/cd
+1246,linux
+1246,shell
+1247,aws
+1247,docker
+1247,kubernetes
+1247,terraform
+1247,ci/cd
+1247,linux
+1247,shell
+1248,agile
+1248,project management
+1248,leadership
+1248,communication
+1248,collaboration
+1248,analytics
+1249,python
+1249,deep learning
+1249,pytorch
+1249,tensorflow
+1249,llm
+1249,machine learning
+1249,git
+1250,javascript
+1250,react
+1250,node.js
+1250,express
+1250,postgresql
+1250,rest api
+1250,git
+1251,python
+1251,sql
+1251,big data
+1251,data engineering
+1251,aws
+1251,postgresql
+1251,problem solving
+1252,agile
+1252,project management
+1252,leadership
+1252,communication
+1252,collaboration
+1252,analytics
+1253,aws
+1253,docker
+1253,kubernetes
+1253,terraform
+1253,ci/cd
+1253,linux
+1253,shell
+1254,python
+1254,sql
+1254,big data
+1254,data engineering
+1254,aws
+1254,postgresql
+1254,problem solving
+1255,python
+1255,machine learning
+1255,pandas
+1255,numpy
+1255,pytorch
+1255,scikit-learn
+1255,sql
+1256,python
+1256,sql
+1256,big data
+1256,data engineering
+1256,aws
+1256,postgresql
+1256,problem solving
+1257,python
+1257,sql
+1257,big data
+1257,data engineering
+1257,aws
+1257,postgresql
+1257,problem solving
+1258,javascript
+1258,react
+1258,node.js
+1258,express
+1258,postgresql
+1258,rest api
+1258,git
+1259,python
+1259,deep learning
+1259,pytorch
+1259,tensorflow
+1259,llm
+1259,machine learning
+1259,git
+1260,aws
+1260,docker
+1260,kubernetes
+1260,terraform
+1260,ci/cd
+1260,linux
+1260,shell
+1261,python
+1261,deep learning
+1261,pytorch
+1261,tensorflow
+1261,llm
+1261,machine learning
+1261,git
+1262,java
+1262,spring boot
+1262,sql
+1262,git
+1262,rest api
+1262,oop
+1262,docker
+1263,agile
+1263,project management
+1263,leadership
+1263,communication
+1263,collaboration
+1263,analytics
+1264,java
+1264,spring boot
+1264,sql
+1264,git
+1264,rest api
+1264,oop
+1264,docker
+1265,python
+1265,machine learning
+1265,pandas
+1265,numpy
+1265,pytorch
+1265,scikit-learn
+1265,sql
+1266,aws
+1266,docker
+1266,kubernetes
+1266,terraform
+1266,ci/cd
+1266,linux
+1266,shell
+1267,agile
+1267,project management
+1267,leadership
+1267,communication
+1267,collaboration
+1267,analytics
+1268,python
+1268,machine learning
+1268,pandas
+1268,numpy
+1268,pytorch
+1268,scikit-learn
+1268,sql
+1269,java
+1269,spring boot
+1269,sql
+1269,git
+1269,rest api
+1269,oop
+1269,docker
+1270,python
+1270,machine learning
+1270,pandas
+1270,numpy
+1270,pytorch
+1270,scikit-learn
+1270,sql
+1271,agile
+1271,project management
+1271,leadership
+1271,communication
+1271,collaboration
+1271,analytics
+1272,python
+1272,sql
+1272,big data
+1272,data engineering
+1272,aws
+1272,postgresql
+1272,problem solving
+1273,python
+1273,machine learning
+1273,pandas
+1273,numpy
+1273,pytorch
+1273,scikit-learn
+1273,sql
+1274,python
+1274,sql
+1274,big data
+1274,data engineering
+1274,aws
+1274,postgresql
+1274,problem solving
+1275,java
+1275,spring boot
+1275,sql
+1275,git
+1275,rest api
+1275,oop
+1275,docker
+1276,javascript
+1276,react
+1276,node.js
+1276,express
+1276,postgresql
+1276,rest api
+1276,git
+1277,javascript
+1277,react
+1277,node.js
+1277,express
+1277,postgresql
+1277,rest api
+1277,git
+1278,javascript
+1278,react
+1278,node.js
+1278,express
+1278,postgresql
+1278,rest api
+1278,git
+1279,python
+1279,machine learning
+1279,pandas
+1279,numpy
+1279,pytorch
+1279,scikit-learn
+1279,sql
+1280,java
+1280,spring boot
+1280,sql
+1280,git
+1280,rest api
+1280,oop
+1280,docker
+1281,python
+1281,sql
+1281,big data
+1281,data engineering
+1281,aws
+1281,postgresql
+1281,problem solving
+1282,python
+1282,machine learning
+1282,pandas
+1282,numpy
+1282,pytorch
+1282,scikit-learn
+1282,sql
+1283,aws
+1283,docker
+1283,kubernetes
+1283,terraform
+1283,ci/cd
+1283,linux
+1283,shell
+1284,aws
+1284,docker
+1284,kubernetes
+1284,terraform
+1284,ci/cd
+1284,linux
+1284,shell
+1285,aws
+1285,docker
+1285,kubernetes
+1285,terraform
+1285,ci/cd
+1285,linux
+1285,shell
+1286,python
+1286,sql
+1286,big data
+1286,data engineering
+1286,aws
+1286,postgresql
+1286,problem solving
+1287,javascript
+1287,react
+1287,node.js
+1287,express
+1287,postgresql
+1287,rest api
+1287,git
+1288,python
+1288,machine learning
+1288,pandas
+1288,numpy
+1288,pytorch
+1288,scikit-learn
+1288,sql
+1289,python
+1289,machine learning
+1289,pandas
+1289,numpy
+1289,pytorch
+1289,scikit-learn
+1289,sql
+1290,java
+1290,spring boot
+1290,sql
+1290,git
+1290,rest api
+1290,oop
+1290,docker
+1291,java
+1291,spring boot
+1291,sql
+1291,git
+1291,rest api
+1291,oop
+1291,docker
+1292,aws
+1292,docker
+1292,kubernetes
+1292,terraform
+1292,ci/cd
+1292,linux
+1292,shell
+1293,java
+1293,spring boot
+1293,sql
+1293,git
+1293,rest api
+1293,oop
+1293,docker
+1294,javascript
+1294,react
+1294,node.js
+1294,express
+1294,postgresql
+1294,rest api
+1294,git
+1295,python
+1295,machine learning
+1295,pandas
+1295,numpy
+1295,pytorch
+1295,scikit-learn
+1295,sql
+1296,python
+1296,sql
+1296,big data
+1296,data engineering
+1296,aws
+1296,postgresql
+1296,problem solving
+1297,aws
+1297,docker
+1297,kubernetes
+1297,terraform
+1297,ci/cd
+1297,linux
+1297,shell
+1298,javascript
+1298,typescript
+1298,react
+1298,html
+1298,css
+1298,redux
+1298,git
+1299,aws
+1299,docker
+1299,kubernetes
+1299,terraform
+1299,ci/cd
+1299,linux
+1299,shell
+1300,python
+1300,machine learning
+1300,pandas
+1300,numpy
+1300,pytorch
+1300,scikit-learn
+1300,sql
+1301,python
+1301,deep learning
+1301,pytorch
+1301,tensorflow
+1301,llm
+1301,machine learning
+1301,git
+1302,java
+1302,spring boot
+1302,sql
+1302,git
+1302,rest api
+1302,oop
+1302,docker
+1303,aws
+1303,docker
+1303,kubernetes
+1303,terraform
+1303,ci/cd
+1303,linux
+1303,shell
+1304,aws
+1304,docker
+1304,kubernetes
+1304,terraform
+1304,ci/cd
+1304,linux
+1304,shell
+1305,python
+1305,sql
+1305,big data
+1305,data engineering
+1305,aws
+1305,postgresql
+1305,problem solving
+1306,python
+1306,deep learning
+1306,pytorch
+1306,tensorflow
+1306,llm
+1306,machine learning
+1306,git
+1307,python
+1307,sql
+1307,big data
+1307,data engineering
+1307,aws
+1307,postgresql
+1307,problem solving
+1308,python
+1308,machine learning
+1308,pandas
+1308,numpy
+1308,pytorch
+1308,scikit-learn
+1308,sql
+1309,java
+1309,spring boot
+1309,sql
+1309,git
+1309,rest api
+1309,oop
+1309,docker
+1310,javascript
+1310,typescript
+1310,react
+1310,html
+1310,css
+1310,redux
+1310,git
+1311,aws
+1311,docker
+1311,kubernetes
+1311,terraform
+1311,ci/cd
+1311,linux
+1311,shell
+1312,javascript
+1312,typescript
+1312,react
+1312,html
+1312,css
+1312,redux
+1312,git
+1313,python
+1313,sql
+1313,big data
+1313,data engineering
+1313,aws
+1313,postgresql
+1313,problem solving
+1314,aws
+1314,docker
+1314,kubernetes
+1314,terraform
+1314,ci/cd
+1314,linux
+1314,shell
+1315,python
+1315,deep learning
+1315,pytorch
+1315,tensorflow
+1315,llm
+1315,machine learning
+1315,git
+1316,python
+1316,machine learning
+1316,pandas
+1316,numpy
+1316,pytorch
+1316,scikit-learn
+1316,sql
+1317,python
+1317,sql
+1317,big data
+1317,data engineering
+1317,aws
+1317,postgresql
+1317,problem solving
+1318,java
+1318,spring boot
+1318,sql
+1318,git
+1318,rest api
+1318,oop
+1318,docker
+1319,javascript
+1319,typescript
+1319,react
+1319,html
+1319,css
+1319,redux
+1319,git
+1320,aws
+1320,docker
+1320,kubernetes
+1320,terraform
+1320,ci/cd
+1320,linux
+1320,shell
+1321,javascript
+1321,react
+1321,node.js
+1321,express
+1321,postgresql
+1321,rest api
+1321,git
+1322,javascript
+1322,typescript
+1322,react
+1322,html
+1322,css
+1322,redux
+1322,git
+1323,java
+1323,spring boot
+1323,sql
+1323,git
+1323,rest api
+1323,oop
+1323,docker
+1324,aws
+1324,docker
+1324,kubernetes
+1324,terraform
+1324,ci/cd
+1324,linux
+1324,shell
+1325,python
+1325,deep learning
+1325,pytorch
+1325,tensorflow
+1325,llm
+1325,machine learning
+1325,git
+1326,javascript
+1326,typescript
+1326,react
+1326,html
+1326,css
+1326,redux
+1326,git
+1327,javascript
+1327,react
+1327,node.js
+1327,express
+1327,postgresql
+1327,rest api
+1327,git
+1328,javascript
+1328,react
+1328,node.js
+1328,express
+1328,postgresql
+1328,rest api
+1328,git
+1329,java
+1329,spring boot
+1329,sql
+1329,git
+1329,rest api
+1329,oop
+1329,docker
+1330,python
+1330,machine learning
+1330,pandas
+1330,numpy
+1330,pytorch
+1330,scikit-learn
+1330,sql
+1331,java
+1331,spring boot
+1331,sql
+1331,git
+1331,rest api
+1331,oop
+1331,docker
+1332,python
+1332,machine learning
+1332,pandas
+1332,numpy
+1332,pytorch
+1332,scikit-learn
+1332,sql
+1333,aws
+1333,docker
+1333,kubernetes
+1333,terraform
+1333,ci/cd
+1333,linux
+1333,shell
+1334,aws
+1334,docker
+1334,kubernetes
+1334,terraform
+1334,ci/cd
+1334,linux
+1334,shell
+1335,javascript
+1335,typescript
+1335,react
+1335,html
+1335,css
+1335,redux
+1335,git
+1336,javascript
+1336,typescript
+1336,react
+1336,html
+1336,css
+1336,redux
+1336,git
+1337,aws
+1337,docker
+1337,kubernetes
+1337,terraform
+1337,ci/cd
+1337,linux
+1337,shell
+1338,aws
+1338,docker
+1338,kubernetes
+1338,terraform
+1338,ci/cd
+1338,linux
+1338,shell
+1339,java
+1339,spring boot
+1339,sql
+1339,git
+1339,rest api
+1339,oop
+1339,docker
+1340,python
+1340,machine learning
+1340,pandas
+1340,numpy
+1340,pytorch
+1340,scikit-learn
+1340,sql
+1341,javascript
+1341,typescript
+1341,react
+1341,html
+1341,css
+1341,redux
+1341,git
+1342,aws
+1342,docker
+1342,kubernetes
+1342,terraform
+1342,ci/cd
+1342,linux
+1342,shell
+1343,javascript
+1343,react
+1343,node.js
+1343,express
+1343,postgresql
+1343,rest api
+1343,git
+1344,java
+1344,spring boot
+1344,sql
+1344,git
+1344,rest api
+1344,oop
+1344,docker
+1345,javascript
+1345,react
+1345,node.js
+1345,express
+1345,postgresql
+1345,rest api
+1345,git
+1346,agile
+1346,project management
+1346,leadership
+1346,communication
+1346,collaboration
+1346,analytics
+1347,javascript
+1347,react
+1347,node.js
+1347,express
+1347,postgresql
+1347,rest api
+1347,git
+1348,javascript
+1348,typescript
+1348,react
+1348,html
+1348,css
+1348,redux
+1348,git
+1349,agile
+1349,project management
+1349,leadership
+1349,communication
+1349,collaboration
+1349,analytics
+1350,python
+1350,machine learning
+1350,pandas
+1350,numpy
+1350,pytorch
+1350,scikit-learn
+1350,sql
+1351,python
+1351,sql
+1351,big data
+1351,data engineering
+1351,aws
+1351,postgresql
+1351,problem solving
+1352,aws
+1352,docker
+1352,kubernetes
+1352,terraform
+1352,ci/cd
+1352,linux
+1352,shell
+1353,agile
+1353,project management
+1353,leadership
+1353,communication
+1353,collaboration
+1353,analytics
+1354,javascript
+1354,react
+1354,node.js
+1354,express
+1354,postgresql
+1354,rest api
+1354,git
+1355,python
+1355,sql
+1355,big data
+1355,data engineering
+1355,aws
+1355,postgresql
+1355,problem solving
+1356,java
+1356,spring boot
+1356,sql
+1356,git
+1356,rest api
+1356,oop
+1356,docker
+1357,agile
+1357,project management
+1357,leadership
+1357,communication
+1357,collaboration
+1357,analytics
+1358,python
+1358,sql
+1358,big data
+1358,data engineering
+1358,aws
+1358,postgresql
+1358,problem solving
+1359,javascript
+1359,typescript
+1359,react
+1359,html
+1359,css
+1359,redux
+1359,git
+1360,java
+1360,spring boot
+1360,sql
+1360,git
+1360,rest api
+1360,oop
+1360,docker
+1361,aws
+1361,docker
+1361,kubernetes
+1361,terraform
+1361,ci/cd
+1361,linux
+1361,shell
+1362,java
+1362,spring boot
+1362,sql
+1362,git
+1362,rest api
+1362,oop
+1362,docker
+1363,javascript
+1363,typescript
+1363,react
+1363,html
+1363,css
+1363,redux
+1363,git
+1364,java
+1364,spring boot
+1364,sql
+1364,git
+1364,rest api
+1364,oop
+1364,docker
+1365,python
+1365,sql
+1365,big data
+1365,data engineering
+1365,aws
+1365,postgresql
+1365,problem solving
+1366,python
+1366,sql
+1366,big data
+1366,data engineering
+1366,aws
+1366,postgresql
+1366,problem solving
+1367,agile
+1367,project management
+1367,leadership
+1367,communication
+1367,collaboration
+1367,analytics
+1368,python
+1368,sql
+1368,big data
+1368,data engineering
+1368,aws
+1368,postgresql
+1368,problem solving
+1369,javascript
+1369,react
+1369,node.js
+1369,express
+1369,postgresql
+1369,rest api
+1369,git
+1370,java
+1370,spring boot
+1370,sql
+1370,git
+1370,rest api
+1370,oop
+1370,docker
+1371,aws
+1371,docker
+1371,kubernetes
+1371,terraform
+1371,ci/cd
+1371,linux
+1371,shell
+1372,javascript
+1372,typescript
+1372,react
+1372,html
+1372,css
+1372,redux
+1372,git
+1373,python
+1373,sql
+1373,big data
+1373,data engineering
+1373,aws
+1373,postgresql
+1373,problem solving
+1374,aws
+1374,docker
+1374,kubernetes
+1374,terraform
+1374,ci/cd
+1374,linux
+1374,shell
+1375,java
+1375,spring boot
+1375,sql
+1375,git
+1375,rest api
+1375,oop
+1375,docker
+1376,javascript
+1376,typescript
+1376,react
+1376,html
+1376,css
+1376,redux
+1376,git
+1377,javascript
+1377,typescript
+1377,react
+1377,html
+1377,css
+1377,redux
+1377,git
+1378,javascript
+1378,typescript
+1378,react
+1378,html
+1378,css
+1378,redux
+1378,git
+1379,python
+1379,deep learning
+1379,pytorch
+1379,tensorflow
+1379,llm
+1379,machine learning
+1379,git
+1380,aws
+1380,docker
+1380,kubernetes
+1380,terraform
+1380,ci/cd
+1380,linux
+1380,shell
+1381,java
+1381,spring boot
+1381,sql
+1381,git
+1381,rest api
+1381,oop
+1381,docker
+1382,aws
+1382,docker
+1382,kubernetes
+1382,terraform
+1382,ci/cd
+1382,linux
+1382,shell
+1383,javascript
+1383,typescript
+1383,react
+1383,html
+1383,css
+1383,redux
+1383,git
+1384,python
+1384,deep learning
+1384,pytorch
+1384,tensorflow
+1384,llm
+1384,machine learning
+1384,git
+1385,java
+1385,spring boot
+1385,sql
+1385,git
+1385,rest api
+1385,oop
+1385,docker
+1386,java
+1386,spring boot
+1386,sql
+1386,git
+1386,rest api
+1386,oop
+1386,docker
+1387,java
+1387,spring boot
+1387,sql
+1387,git
+1387,rest api
+1387,oop
+1387,docker
+1388,aws
+1388,docker
+1388,kubernetes
+1388,terraform
+1388,ci/cd
+1388,linux
+1388,shell
+1389,java
+1389,spring boot
+1389,sql
+1389,git
+1389,rest api
+1389,oop
+1389,docker
+1390,javascript
+1390,react
+1390,node.js
+1390,express
+1390,postgresql
+1390,rest api
+1390,git
+1391,aws
+1391,docker
+1391,kubernetes
+1391,terraform
+1391,ci/cd
+1391,linux
+1391,shell
+1392,aws
+1392,docker
+1392,kubernetes
+1392,terraform
+1392,ci/cd
+1392,linux
+1392,shell
+1393,javascript
+1393,typescript
+1393,react
+1393,html
+1393,css
+1393,redux
+1393,git
+1394,java
+1394,spring boot
+1394,sql
+1394,git
+1394,rest api
+1394,oop
+1394,docker
+1395,java
+1395,spring boot
+1395,sql
+1395,git
+1395,rest api
+1395,oop
+1395,docker
+1396,javascript
+1396,typescript
+1396,react
+1396,html
+1396,css
+1396,redux
+1396,git
+1397,aws
+1397,docker
+1397,kubernetes
+1397,terraform
+1397,ci/cd
+1397,linux
+1397,shell
+1398,python
+1398,deep learning
+1398,pytorch
+1398,tensorflow
+1398,llm
+1398,machine learning
+1398,git
+1399,javascript
+1399,typescript
+1399,react
+1399,html
+1399,css
+1399,redux
+1399,git
+1400,javascript
+1400,react
+1400,node.js
+1400,express
+1400,postgresql
+1400,rest api
+1400,git
+1401,python
+1401,sql
+1401,big data
+1401,data engineering
+1401,aws
+1401,postgresql
+1401,problem solving
+1402,java
+1402,spring boot
+1402,sql
+1402,git
+1402,rest api
+1402,oop
+1402,docker
+1403,javascript
+1403,typescript
+1403,react
+1403,html
+1403,css
+1403,redux
+1403,git
+1404,javascript
+1404,typescript
+1404,react
+1404,html
+1404,css
+1404,redux
+1404,git
+1405,java
+1405,spring boot
+1405,sql
+1405,git
+1405,rest api
+1405,oop
+1405,docker
+1406,aws
+1406,docker
+1406,kubernetes
+1406,terraform
+1406,ci/cd
+1406,linux
+1406,shell
+1407,aws
+1407,docker
+1407,kubernetes
+1407,terraform
+1407,ci/cd
+1407,linux
+1407,shell
+1408,python
+1408,deep learning
+1408,pytorch
+1408,tensorflow
+1408,llm
+1408,machine learning
+1408,git
+1409,python
+1409,deep learning
+1409,pytorch
+1409,tensorflow
+1409,llm
+1409,machine learning
+1409,git
+1410,javascript
+1410,react
+1410,node.js
+1410,express
+1410,postgresql
+1410,rest api
+1410,git
+1411,javascript
+1411,react
+1411,node.js
+1411,express
+1411,postgresql
+1411,rest api
+1411,git
+1412,aws
+1412,docker
+1412,kubernetes
+1412,terraform
+1412,ci/cd
+1412,linux
+1412,shell
+1413,javascript
+1413,typescript
+1413,react
+1413,html
+1413,css
+1413,redux
+1413,git
+1414,javascript
+1414,typescript
+1414,react
+1414,html
+1414,css
+1414,redux
+1414,git
+1415,java
+1415,spring boot
+1415,sql
+1415,git
+1415,rest api
+1415,oop
+1415,docker
+1416,javascript
+1416,typescript
+1416,react
+1416,html
+1416,css
+1416,redux
+1416,git
+1417,java
+1417,spring boot
+1417,sql
+1417,git
+1417,rest api
+1417,oop
+1417,docker
+1418,python
+1418,deep learning
+1418,pytorch
+1418,tensorflow
+1418,llm
+1418,machine learning
+1418,git
+1419,java
+1419,spring boot
+1419,sql
+1419,git
+1419,rest api
+1419,oop
+1419,docker
+1420,python
+1420,deep learning
+1420,pytorch
+1420,tensorflow
+1420,llm
+1420,machine learning
+1420,git
+1421,agile
+1421,project management
+1421,leadership
+1421,communication
+1421,collaboration
+1421,analytics
+1422,python
+1422,machine learning
+1422,pandas
+1422,numpy
+1422,pytorch
+1422,scikit-learn
+1422,sql
+1423,python
+1423,machine learning
+1423,pandas
+1423,numpy
+1423,pytorch
+1423,scikit-learn
+1423,sql
+1424,python
+1424,deep learning
+1424,pytorch
+1424,tensorflow
+1424,llm
+1424,machine learning
+1424,git
+1425,aws
+1425,docker
+1425,kubernetes
+1425,terraform
+1425,ci/cd
+1425,linux
+1425,shell
+1426,aws
+1426,docker
+1426,kubernetes
+1426,terraform
+1426,ci/cd
+1426,linux
+1426,shell
+1427,python
+1427,machine learning
+1427,pandas
+1427,numpy
+1427,pytorch
+1427,scikit-learn
+1427,sql
+1428,java
+1428,spring boot
+1428,sql
+1428,git
+1428,rest api
+1428,oop
+1428,docker
+1429,agile
+1429,project management
+1429,leadership
+1429,communication
+1429,collaboration
+1429,analytics
+1430,aws
+1430,docker
+1430,kubernetes
+1430,terraform
+1430,ci/cd
+1430,linux
+1430,shell
+1431,python
+1431,sql
+1431,big data
+1431,data engineering
+1431,aws
+1431,postgresql
+1431,problem solving
+1432,javascript
+1432,typescript
+1432,react
+1432,html
+1432,css
+1432,redux
+1432,git
+1433,javascript
+1433,typescript
+1433,react
+1433,html
+1433,css
+1433,redux
+1433,git
+1434,agile
+1434,project management
+1434,leadership
+1434,communication
+1434,collaboration
+1434,analytics
+1435,javascript
+1435,react
+1435,node.js
+1435,express
+1435,postgresql
+1435,rest api
+1435,git
+1436,javascript
+1436,react
+1436,node.js
+1436,express
+1436,postgresql
+1436,rest api
+1436,git
+1437,javascript
+1437,react
+1437,node.js
+1437,express
+1437,postgresql
+1437,rest api
+1437,git
+1438,python
+1438,deep learning
+1438,pytorch
+1438,tensorflow
+1438,llm
+1438,machine learning
+1438,git
+1439,python
+1439,machine learning
+1439,pandas
+1439,numpy
+1439,pytorch
+1439,scikit-learn
+1439,sql
+1440,java
+1440,spring boot
+1440,sql
+1440,git
+1440,rest api
+1440,oop
+1440,docker
+1441,javascript
+1441,typescript
+1441,react
+1441,html
+1441,css
+1441,redux
+1441,git
+1442,javascript
+1442,typescript
+1442,react
+1442,html
+1442,css
+1442,redux
+1442,git
+1443,python
+1443,deep learning
+1443,pytorch
+1443,tensorflow
+1443,llm
+1443,machine learning
+1443,git
+1444,python
+1444,sql
+1444,big data
+1444,data engineering
+1444,aws
+1444,postgresql
+1444,problem solving
+1445,agile
+1445,project management
+1445,leadership
+1445,communication
+1445,collaboration
+1445,analytics
+1446,java
+1446,spring boot
+1446,sql
+1446,git
+1446,rest api
+1446,oop
+1446,docker
+1447,javascript
+1447,react
+1447,node.js
+1447,express
+1447,postgresql
+1447,rest api
+1447,git
+1448,python
+1448,machine learning
+1448,pandas
+1448,numpy
+1448,pytorch
+1448,scikit-learn
+1448,sql
+1449,java
+1449,spring boot
+1449,sql
+1449,git
+1449,rest api
+1449,oop
+1449,docker
+1450,javascript
+1450,react
+1450,node.js
+1450,express
+1450,postgresql
+1450,rest api
+1450,git
+1451,javascript
+1451,react
+1451,node.js
+1451,express
+1451,postgresql
+1451,rest api
+1451,git
+1452,aws
+1452,docker
+1452,kubernetes
+1452,terraform
+1452,ci/cd
+1452,linux
+1452,shell
+1453,java
+1453,spring boot
+1453,sql
+1453,git
+1453,rest api
+1453,oop
+1453,docker
+1454,javascript
+1454,typescript
+1454,react
+1454,html
+1454,css
+1454,redux
+1454,git
+1455,python
+1455,deep learning
+1455,pytorch
+1455,tensorflow
+1455,llm
+1455,machine learning
+1455,git
+1456,java
+1456,spring boot
+1456,sql
+1456,git
+1456,rest api
+1456,oop
+1456,docker
+1457,agile
+1457,project management
+1457,leadership
+1457,communication
+1457,collaboration
+1457,analytics
+1458,python
+1458,deep learning
+1458,pytorch
+1458,tensorflow
+1458,llm
+1458,machine learning
+1458,git
+1459,python
+1459,sql
+1459,big data
+1459,data engineering
+1459,aws
+1459,postgresql
+1459,problem solving
+1460,python
+1460,deep learning
+1460,pytorch
+1460,tensorflow
+1460,llm
+1460,machine learning
+1460,git
+1461,python
+1461,sql
+1461,big data
+1461,data engineering
+1461,aws
+1461,postgresql
+1461,problem solving
+1462,javascript
+1462,react
+1462,node.js
+1462,express
+1462,postgresql
+1462,rest api
+1462,git
+1463,agile
+1463,project management
+1463,leadership
+1463,communication
+1463,collaboration
+1463,analytics
+1464,agile
+1464,project management
+1464,leadership
+1464,communication
+1464,collaboration
+1464,analytics
+1465,java
+1465,spring boot
+1465,sql
+1465,git
+1465,rest api
+1465,oop
+1465,docker
+1466,python
+1466,sql
+1466,big data
+1466,data engineering
+1466,aws
+1466,postgresql
+1466,problem solving
+1467,agile
+1467,project management
+1467,leadership
+1467,communication
+1467,collaboration
+1467,analytics
+1468,python
+1468,sql
+1468,big data
+1468,data engineering
+1468,aws
+1468,postgresql
+1468,problem solving
+1469,aws
+1469,docker
+1469,kubernetes
+1469,terraform
+1469,ci/cd
+1469,linux
+1469,shell
+1470,python
+1470,deep learning
+1470,pytorch
+1470,tensorflow
+1470,llm
+1470,machine learning
+1470,git
+1471,javascript
+1471,react
+1471,node.js
+1471,express
+1471,postgresql
+1471,rest api
+1471,git
+1472,python
+1472,sql
+1472,big data
+1472,data engineering
+1472,aws
+1472,postgresql
+1472,problem solving
+1473,aws
+1473,docker
+1473,kubernetes
+1473,terraform
+1473,ci/cd
+1473,linux
+1473,shell
+1474,java
+1474,spring boot
+1474,sql
+1474,git
+1474,rest api
+1474,oop
+1474,docker
+1475,python
+1475,machine learning
+1475,pandas
+1475,numpy
+1475,pytorch
+1475,scikit-learn
+1475,sql
+1476,java
+1476,spring boot
+1476,sql
+1476,git
+1476,rest api
+1476,oop
+1476,docker
+1477,python
+1477,sql
+1477,big data
+1477,data engineering
+1477,aws
+1477,postgresql
+1477,problem solving
+1478,python
+1478,deep learning
+1478,pytorch
+1478,tensorflow
+1478,llm
+1478,machine learning
+1478,git
+1479,javascript
+1479,typescript
+1479,react
+1479,html
+1479,css
+1479,redux
+1479,git
+1480,javascript
+1480,react
+1480,node.js
+1480,express
+1480,postgresql
+1480,rest api
+1480,git
+1481,aws
+1481,docker
+1481,kubernetes
+1481,terraform
+1481,ci/cd
+1481,linux
+1481,shell
+1482,javascript
+1482,react
+1482,node.js
+1482,express
+1482,postgresql
+1482,rest api
+1482,git
+1483,agile
+1483,project management
+1483,leadership
+1483,communication
+1483,collaboration
+1483,analytics
+1484,javascript
+1484,react
+1484,node.js
+1484,express
+1484,postgresql
+1484,rest api
+1484,git
+1485,agile
+1485,project management
+1485,leadership
+1485,communication
+1485,collaboration
+1485,analytics
+1486,python
+1486,machine learning
+1486,pandas
+1486,numpy
+1486,pytorch
+1486,scikit-learn
+1486,sql
+1487,python
+1487,sql
+1487,big data
+1487,data engineering
+1487,aws
+1487,postgresql
+1487,problem solving
+1488,python
+1488,machine learning
+1488,pandas
+1488,numpy
+1488,pytorch
+1488,scikit-learn
+1488,sql
+1489,javascript
+1489,typescript
+1489,react
+1489,html
+1489,css
+1489,redux
+1489,git
+1490,python
+1490,machine learning
+1490,pandas
+1490,numpy
+1490,pytorch
+1490,scikit-learn
+1490,sql
+1491,python
+1491,machine learning
+1491,pandas
+1491,numpy
+1491,pytorch
+1491,scikit-learn
+1491,sql
+1492,python
+1492,sql
+1492,big data
+1492,data engineering
+1492,aws
+1492,postgresql
+1492,problem solving
+1493,python
+1493,sql
+1493,big data
+1493,data engineering
+1493,aws
+1493,postgresql
+1493,problem solving
+1494,java
+1494,spring boot
+1494,sql
+1494,git
+1494,rest api
+1494,oop
+1494,docker
+1495,python
+1495,deep learning
+1495,pytorch
+1495,tensorflow
+1495,llm
+1495,machine learning
+1495,git
+1496,python
+1496,sql
+1496,big data
+1496,data engineering
+1496,aws
+1496,postgresql
+1496,problem solving
+1497,javascript
+1497,react
+1497,node.js
+1497,express
+1497,postgresql
+1497,rest api
+1497,git
+1498,javascript
+1498,react
+1498,node.js
+1498,express
+1498,postgresql
+1498,rest api
+1498,git
+1499,agile
+1499,project management
+1499,leadership
+1499,communication
+1499,collaboration
+1499,analytics
+1500,python
+1500,machine learning
+1500,pandas
+1500,numpy
+1500,pytorch
+1500,scikit-learn
+1500,sql

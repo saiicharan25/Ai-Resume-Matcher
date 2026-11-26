@@ -1,0 +1,108 @@
+# Dictionary of common skills categorized for extraction
+# Each skill has a canonical name and optional lowercase aliases/patterns for matching.
+
+SKILLS_DICT = {
+    "Languages": {
+        "python": ["python", "py"],
+        "javascript": ["javascript", "js", "ecmascript"],
+        "typescript": ["typescript", "ts"],
+        "java": ["java"],
+        "c++": ["c\\+\\+", "cpp"],
+        "c#": ["c#", "csharp"],
+        "c": ["\\bc\\b"],
+        "go": ["\\bgo\\b", "golang"],
+        "rust": ["rust", "rs"],
+        "ruby": ["ruby", "rails"],
+        "php": ["php"],
+        "swift": ["swift"],
+        "kotlin": ["kotlin"],
+        "scala": ["scala"],
+        "r": ["\\br\\b"],
+        "sql": ["sql"],
+        "html": ["html", "html5"],
+        "css": ["css", "css3"],
+        "shell": ["shell", "bash", "sh", "powershell"]
+    },
+    "Frameworks & Libraries": {
+        "react": ["react", "react\\.js", "reactjs"],
+        "angular": ["angular", "angularjs"],
+        "vue": ["vue", "vue\\.js", "vuejs"],
+        "next.js": ["next\\.js", "nextjs"],
+        "svelte": ["svelte"],
+        "node.js": ["node\\.js", "nodejs", "node"],
+        "express": ["express", "expressjs"],
+        "django": ["django"],
+        "flask": ["flask"],
+        "fastapi": ["fastapi"],
+        "spring boot": ["spring boot", "spring", "springboot"],
+        "laravel": ["laravel"],
+        "asp.net": ["asp\\.net", "dotnet", "\\.net"],
+        "pytorch": ["pytorch", "torch"],
+        "tensorflow": ["tensorflow", "tf"],
+        "keras": ["keras"],
+        "scikit-learn": ["scikit-learn", "sklearn"],
+        "pandas": ["pandas"],
+        "numpy": ["numpy"],
+        "opencv": ["opencv"],
+        "flutter": ["flutter"],
+        "react native": ["react native", "reactnative"],
+        "hibernate": ["hibernate", "jpa"],
+        "redux": ["redux"]
+    },
+    "Databases": {
+        "postgresql": ["postgresql", "postgres"],
+        "mysql": ["mysql"],
+        "mongodb": ["mongodb", "mongo"],
+        "redis": ["redis"],
+        "sqlite": ["sqlite"],
+        "oracle": ["oracle db", "oracle"],
+        "sql server": ["sql server", "mssql"],
+        "cassandra": ["cassandra"],
+        "elasticsearch": ["elasticsearch", "elastic"],
+        "dynamodb": ["dynamodb"],
+        "firebase": ["firebase", "firestore"]
+    },
+    "Cloud & DevOps": {
+        "aws": ["aws", "amazon web services", "ec2", "s3", "rds", "lambda"],
+        "azure": ["azure", "microsoft azure"],
+        "gcp": ["gcp", "google cloud", "google cloud platform"],
+        "docker": ["docker"],
+        "kubernetes": ["kubernetes", "k8s"],
+        "terraform": ["terraform"],
+        "ansible": ["ansible"],
+        "jenkins": ["jenkins"],
+        "github actions": ["github actions", "github-actions"],
+        "ci/cd": ["ci/cd", "cicd", "continuous integration", "continuous deployment"],
+        "git": ["git", "github", "gitlab", "bitbucket"],
+        "linux": ["linux", "ubuntu", "debian", "redhat", "centos"]
+    },
+    "Data & AI": {
+        "machine learning": ["machine learning", "ml"],
+        "deep learning": ["deep learning", "dl"],
+        "nlp": ["nlp", "natural language processing"],
+        "computer vision": ["computer vision", "cv"],
+        "data science": ["data science", "data analysis"],
+        "big data": ["big data", "hadoop", "spark", "pyspark"],
+        "data engineering": ["data engineering", "etl", "data pipeline"],
+        "analytics": ["analytics", "data visualization", "tableau", "power bi"],
+        "llm": ["llm", "large language models", "gpt", "rag", "langchain", "huggingface"]
+    },
+    "Software Engineering Concepts": {
+        "rest api": ["rest api", "restful", "rest apis", "apis"],
+        "graphql": ["graphql"],
+        "microservices": ["microservices", "microservice", "distributed systems"],
+        "agile": ["agile", "scrum", "kanban"],
+        "system design": ["system design", "software architecture"],
+        "oop": ["oop", "object oriented", "object-oriented programming"],
+        "mvc": ["mvc"],
+        "tdd": ["tdd", "test driven development", "testing", "unit test", "jest", "junit"]
+    },
+    "Soft Skills & Management": {
+        "leadership": ["leadership", "leading", "team lead"],
+        "communication": ["communication", "written communication", "presentation"],
+        "collaboration": ["collaboration", "teamwork", "team player"],
+        "problem solving": ["problem solving", "analytical skills", "troubleshooting"],
+        "project management": ["project management", "pmp", "product management"],
+        "mentorship": ["mentorship", "mentoring", "coaching"]
+    }
+}
